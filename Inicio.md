@@ -1,4 +1,4 @@
-### Sistema de gestión de música
+### Sistema de gestión de música-Glosario
 
 Este proyecto implementa un sistema modular desarrollado en y pruebas unitarias
  
