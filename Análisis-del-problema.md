@@ -4,6 +4,7 @@ Se desea crear un sistema de gestión de música que registra un nuevo usuario, 
 # 👥Actores principales:
 
 Usuario del sistema de gestión de música: Persona registrada que alista su música personalizada.​
+
 Canción: ???
 
 # Problema a solucionar:
